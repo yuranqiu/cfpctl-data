@@ -235,6 +235,7 @@
   - name: '2027'
     abstract: '2026-07-24T23:59:59-12:00'
     deadline: '2026-07-31T23:59:59-12:00'
+    notification: '2026-12-08'
   accept_rate: 18.8%(327/1740 26')
 - name: IPSN
   slug: ipsn
@@ -490,12 +491,14 @@
   - name: '2026'
     abstract: '2025-09-11T23:59:59-07:00'
     deadline: '2025-09-18T23:59:59-07:00'
-  - name: '2027'
+  - name: 2027 Spring Cycle
     abstract: '2026-04-16T23:59:59-04:00'
     deadline: '2026-04-23T23:59:59-04:00'
-  - name: '2027'
+    notification: '2026-07-23'
+  - name: 2027 Fall Cycle
     abstract: '2026-09-10T23:59:59-04:00'
     deadline: '2026-09-17T23:59:59-04:00'
+    notification: '2026-12-08'
   accept_rate: 22.8%(150/659 26')
 - name: SECON
   slug: secon

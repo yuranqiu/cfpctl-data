@@ -406,6 +406,7 @@
       notification: '2026-10-20'
     - name: SE in Practice (SEIP)
       deadline: '2026-10-23T23:59:59-12:00'
+      notification: '2026-12-11'
     - name: Tool Demo & Data Showcase
       deadline: '2026-10-23T23:59:59-12:00'
     - name: Posters
@@ -417,7 +418,8 @@
     - name: Tutorials
       deadline: '2026-10-23T23:59:59-12:00'
     - name: Journal-first Papers
-      deadline: '2026-10-23T23:59:59-12:00'
+      deadline: '2026-10-30T23:59:59-12:00'
+      notification: '2026-12-11'
     - name: SEET (Education)
       deadline: '2026-10-23T23:59:59-12:00'
   accept_rate: 21.9%(321/1469 26')
@@ -589,6 +591,10 @@
   - name: '2026'
     abstract: '2026-04-24T23:59:59-12:00'
     deadline: '2026-04-24T23:59:59-12:00'
+  - name: '2027'
+    abstract: '2027-04-09T23:59:59-12:00'
+    deadline: '2027-04-16T23:59:59-12:00'
+    notification: '2027-07-09'
   accept_rate: 27.6%(47/170 25')
 - name: ISSTA
   slug: issta
@@ -882,6 +888,10 @@
   - name: '2026'
     abstract: '2026-02-16T23:59:59-12:00'
     deadline: '2026-02-23T23:59:59-12:00'
+  - name: '2027'
+    abstract: '2027-02-22T23:59:59-12:00'
+    deadline: '2027-03-01T23:59:59-12:00'
+    notification: '2027-05-14'
   accept_rate: 24.0%(24/100 26')
 - name: REFSQ
   slug: refsq
@@ -987,6 +997,7 @@
     deadline: '2025-06-09T23:59:59-12:00'
   - name: '2026'
     deadline: '2026-06-11T23:59:59-12:00'
+    notification: '2026-07-30'
   accept_rate: 40.4%(21/52 23')
 - name: SEKE
   slug: seke

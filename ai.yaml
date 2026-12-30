@@ -102,7 +102,8 @@
     - '2026-10-15'
     - '2026-11-15'
     - '2026-12-15'
-    note: Submit via ARR monthly; commit to ACL by Feb 15 for main conference
+    - '2027-03-15'
+    note: 'ACL 2027: submit via ARR by January 4 and commit to ACL by March 15.'
   cycles:
   - name: '2021'
     abstract: '2021-01-25T23:59:59-12:00'
@@ -124,6 +125,9 @@
     deadline: '2025-02-15T23:59:59-12:00'
   - name: '2026'
     deadline: '2026-01-05T23:59:59-12:00'
+  - name: '2027'
+    deadline: '2027-01-04T23:59:00-12:00'
+    notification: '2027-05-07'
   accept_rate: 18.9%(2296/12148 26')
 - name: ACML
   slug: acml
@@ -523,7 +527,7 @@
   - name: '2027'
     abstract: '2026-12-07T23:59:59-12:00'
     deadline: '2026-12-14T23:59:59-12:00'
-    notification: '2027-02-26'
+    notification: '2027-03-19'
   accept_rate: 22.7%(90/397 26')
 - name: ICCBR
   slug: iccbr
@@ -561,6 +565,10 @@
   - name: '2025'
     abstract: '2025-03-04T09:59:59+00:00'
     deadline: '2025-03-08T09:59:59+00:00'
+  - name: '2027'
+    abstract: '2027-03-04T23:59:59-12:00'
+    deadline: '2027-03-11T23:59:59-12:00'
+    notification: '2027-06-09'
   accept_rate: 24.0%(2701/11239 25')
 - name: ICDAR
   slug: icdar
@@ -580,7 +588,7 @@
     abstract: '2026-02-13T23:59:59-12:00'
     deadline: '2026-02-27T23:59:59-12:00'
   - name: '2027'
-    abstract: '2027-01-31T23:59:59-12:00'
+    abstract: '2027-02-26T23:59:00-12:00'
     deadline: '2027-03-05T23:59:00-12:00'
     notification: '2027-05-15'
   accept_rate: 47.5%(140/295 26')
@@ -623,7 +631,11 @@
   - name: '2026'
     abstract: '2026-01-24T11:59:59+00:00'
     deadline: '2026-01-29T11:59:59+00:00'
+  - name: '2027'
+    abstract: '2027-01-14T23:59:00-12:00'
+    deadline: '2027-01-22T23:59:00-12:00'
   accept_rate: 26.6%(6552/24661 26')
+  cfp: https://icml.cc/Conferences/2027/CallForPapers
 - name: ICONIP
   slug: iconip
   rank:
