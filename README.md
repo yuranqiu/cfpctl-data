@@ -36,8 +36,10 @@ Each YAML file contains a list of conferences:
 ## Contributing
 
 1. Edit the appropriate YAML file
-2. Run validation: `cfpctl validate`
-3. Submit a PR
+2. Run `cfpctl validate --data-dir .` in this repository.
+3. Submit a PR with the official schedule URL for each changed date. Identify the edition, round, track and time zone. Keep uncertain fields for manual review.
+
+The daily workflow in [cfpctl](https://github.com/yuranqiu/cfpctl/actions/workflows/daily-update.yml) proposes changes on a dedicated branch. This repository runs the pinned Go validator on pull requests and pushes to main. The reviewed schedules and source links for the first release are in [PR #1](https://github.com/yuranqiu/cfpctl-data/pull/1).
 
 ## License
 

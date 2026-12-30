@@ -1,0 +1,40 @@
+name: Validate conference data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out the reviewed cfpctl validator
+        uses: actions/checkout@v7
+        with:
+          repository: yuranqiu/cfpctl
+          ref: cfc01905a52209c66a0430cdcd24ea5ac334ff6c
+          path: validator
+          persist-credentials: false
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: validator/go.mod
+          cache-dependency-path: validator/go.sum
+
+      - name: Require all categories and validate YAML
+        working-directory: validator
+        run: |
+          for file in data/*.yaml; do
+            test -s "../${file##*/}"
+          done
+          go run . validate --data-dir ..
